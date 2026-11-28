@@ -1,3 +1,6 @@
 data/schedule.bin
-student-java/out/
-student-cpp/out/
+out/
+mock/out/
+.gradle/
+build/
+/gradle/

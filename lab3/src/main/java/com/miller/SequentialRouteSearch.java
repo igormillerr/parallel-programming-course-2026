@@ -1,6 +1,6 @@
 package com.miller;
 
-public final class SequentialRouteSearch {
+public final class SequentialRouteSearch implements Stage1Searcher {
     private static final int MINUTES_PER_DAY = 24 * 60;
     private static final int MIN_CONNECTION_MINUTES = 60;
     private static final int MAX_CONNECTION_MINUTES = 360;
@@ -13,6 +13,7 @@ public final class SequentialRouteSearch {
         this.index = index;
     }
 
+    @Override
     public Stage1SearchResult search(String fromCode, String toCode, int day) {
         int from = schedule.airportId(fromCode);
         int to = schedule.airportId(toCode);
@@ -23,12 +24,23 @@ public final class SequentialRouteSearch {
 
         int dayStart = day * MINUTES_PER_DAY;
         int dayEnd = dayStart + MINUTES_PER_DAY;
-        int position = index.lowerBound(from, dayStart);
-        int end = index.end(from);
+
+        int firstFlightBegin = index.lowerBound(from, dayStart);
+        int firstFlightEnd = index.lowerBound(from, dayEnd);
+
+        return searchRange(
+                from,
+                to,
+                firstFlightBegin,
+                firstFlightEnd
+        );
+    }
+
+    Stage1SearchResult searchRange(int from, int to, int firstFlightBegin, int firstFlightEnd) {
         long count = 0;
         Stage1TopRoutes topRoutes = new Stage1TopRoutes();
 
-        while (position < end && index.departureAt(position) < dayEnd) {
+        for (int position = firstFlightBegin; position < firstFlightEnd; position++) {
             int firstFlightId = index.flightIdAt(position);
             int firstArrivalAirport = schedule.to(firstFlightId);
 
@@ -93,7 +105,7 @@ public final class SequentialRouteSearch {
                                     if (!thirdAirportRepeated && thirdArrivalAirport == to) {
                                         count++;
                                         int price = schedule.price(firstFlightId) + schedule.price(secondFlightId)
-                                                        + schedule.price(thirdFlightId);
+                                                + schedule.price(thirdFlightId);
                                         int duration = schedule.arr(thirdFlightId) - schedule.dep(firstFlightId);
                                         topRoutes.offer(
                                                 price,
@@ -112,9 +124,8 @@ public final class SequentialRouteSearch {
                     }
                 }
             }
-            position++;
         }
-
         return new Stage1SearchResult(count, topRoutes.sorted());
     }
+
 }

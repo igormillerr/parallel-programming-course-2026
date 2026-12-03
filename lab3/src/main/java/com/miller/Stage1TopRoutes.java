@@ -63,6 +63,26 @@ public final class Stage1TopRoutes {
         return List.copyOf(result);
     }
 
+    public void offer(Stage1Route route) {
+        if (size < LIMIT) {
+            routes[size] = route;
+            size++;
+            recomputeWorstIndex();
+            return;
+        }
+
+        if (route.compareTo(routes[worstIndex]) < 0) {
+            routes[worstIndex] = route;
+            recomputeWorstIndex();
+        }
+    }
+
+    public void offerAll(List<Stage1Route> candidates) {
+        for (Stage1Route route : candidates) {
+            offer(route);
+        }
+    }
+
     private void recomputeWorstIndex() {
         worstIndex = 0;
 

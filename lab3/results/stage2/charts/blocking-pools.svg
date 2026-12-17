@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<title>Stage 2: doubling the blocking pool</title>
+<desc>Median across runs at each rate; whiskers show min and max. Crosses mark failed runs. Labels mark the lowest tested rate with a failed run. All correctness counters are zero.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="13" fill="#263238">
+<text x="85.0" y="30.0" font-size="22" font-weight="bold">Stage 2: doubling the blocking pool</text>
+<text x="85.0" y="55.0" >20 s measurement + 5 s warm-up; deadline 300 ms; reserve 10 ms; retries 2</text>
+<text x="85.0" y="77.0" >Median and min–max across runs; × = failed run; labels = lowest rate with a fail</text>
+<line x1="85.0" y1="495.0" x2="965.0" y2="495.0" stroke="#e4e9ec" />
+<text x="73.0" y="499.0" text-anchor="end">85.0</text>
+<line x1="85.0" y1="429.2" x2="965.0" y2="429.2" stroke="#e4e9ec" />
+<text x="73.0" y="433.2" text-anchor="end">87.5</text>
+<line x1="85.0" y1="363.3" x2="965.0" y2="363.3" stroke="#e4e9ec" />
+<text x="73.0" y="367.3" text-anchor="end">90.0</text>
+<line x1="85.0" y1="297.5" x2="965.0" y2="297.5" stroke="#e4e9ec" />
+<text x="73.0" y="301.5" text-anchor="end">92.5</text>
+<line x1="85.0" y1="231.7" x2="965.0" y2="231.7" stroke="#e4e9ec" />
+<text x="73.0" y="235.7" text-anchor="end">95.0</text>
+<line x1="85.0" y1="165.8" x2="965.0" y2="165.8" stroke="#e4e9ec" />
+<text x="73.0" y="169.8" text-anchor="end">97.5</text>
+<line x1="85.0" y1="100.0" x2="965.0" y2="100.0" stroke="#e4e9ec" />
+<text x="73.0" y="104.0" text-anchor="end">100.0</text>
+<line x1="85.0" y1="100.0" x2="85.0" y2="495.0" stroke="#edf0f2" />
+<text x="85.0" y="519.0" text-anchor="middle">0</text>
+<line x1="222.1" y1="100.0" x2="222.1" y2="495.0" stroke="#edf0f2" />
+<text x="222.1" y="519.0" text-anchor="middle">25</text>
+<line x1="359.1" y1="100.0" x2="359.1" y2="495.0" stroke="#edf0f2" />
+<text x="359.1" y="519.0" text-anchor="middle">50</text>
+<line x1="496.2" y1="100.0" x2="496.2" y2="495.0" stroke="#edf0f2" />
+<text x="496.2" y="519.0" text-anchor="middle">75</text>
+<line x1="633.3" y1="100.0" x2="633.3" y2="495.0" stroke="#edf0f2" />
+<text x="633.3" y="519.0" text-anchor="middle">100</text>
+<line x1="770.4" y1="100.0" x2="770.4" y2="495.0" stroke="#edf0f2" />
+<text x="770.4" y="519.0" text-anchor="middle">125</text>
+<line x1="907.4" y1="100.0" x2="907.4" y2="495.0" stroke="#edf0f2" />
+<text x="907.4" y="519.0" text-anchor="middle">150</text>
+<line x1="85.0" y1="152.7" x2="965.0" y2="152.7" stroke="#9b2532" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="960.0" y="145.7" text-anchor="end" fill="#9b2532">HOLDS threshold: 98</text>
+<line x1="85.0" y1="100.0" x2="85.0" y2="495.0" stroke="#263238" />
+<line x1="85.0" y1="495.0" x2="965.0" y2="495.0" stroke="#263238" />
+<text x="525.0" y="543.0" text-anchor="middle">Searches per second</text>
+<text x="22.0" y="297.5" text-anchor="middle" transform="rotate(-90 22 297.5)">Answered, %</text>
+<line x1="222.1" y1="119.8" x2="222.1" y2="119.8" stroke="#1665a7" stroke-width="2"/>
+<line x1="218.1" y1="119.8" x2="226.1" y2="119.8" stroke="#1665a7" />
+<line x1="218.1" y1="119.8" x2="226.1" y2="119.8" stroke="#1665a7" />
+<circle cx="222.1" cy="119.8" r="4" fill="#1665a7"/>
+<line x1="359.1" y1="119.0" x2="359.1" y2="119.0" stroke="#1665a7" stroke-width="2"/>
+<line x1="355.1" y1="119.0" x2="363.1" y2="119.0" stroke="#1665a7" />
+<line x1="355.1" y1="119.0" x2="363.1" y2="119.0" stroke="#1665a7" />
+<circle cx="359.1" cy="119.0" r="4" fill="#1665a7"/>
+<line x1="414.0" y1="120.0" x2="414.0" y2="119.0" stroke="#1665a7" stroke-width="2"/>
+<line x1="410.0" y1="120.0" x2="418.0" y2="120.0" stroke="#1665a7" />
+<line x1="410.0" y1="119.0" x2="418.0" y2="119.0" stroke="#1665a7" />
+<circle cx="414.0" cy="119.5" r="4" fill="#1665a7"/>
+<line x1="441.4" y1="120.3" x2="441.4" y2="119.8" stroke="#1665a7" stroke-width="2"/>
+<line x1="437.4" y1="120.3" x2="445.4" y2="120.3" stroke="#1665a7" />
+<line x1="437.4" y1="119.8" x2="445.4" y2="119.8" stroke="#1665a7" />
+<circle cx="441.4" cy="120.0" r="4" fill="#1665a7"/>
+<line x1="468.8" y1="134.0" x2="468.8" y2="133.2" stroke="#1665a7" stroke-width="2"/>
+<line x1="464.8" y1="134.0" x2="472.8" y2="134.0" stroke="#1665a7" />
+<line x1="464.8" y1="133.2" x2="472.8" y2="133.2" stroke="#1665a7" />
+<circle cx="468.8" cy="133.6" r="4" fill="#1665a7"/>
+<line x1="496.2" y1="366.5" x2="496.2" y2="362.0" stroke="#1665a7" stroke-width="2"/>
+<line x1="492.2" y1="366.5" x2="500.2" y2="366.5" stroke="#1665a7" />
+<line x1="492.2" y1="362.0" x2="500.2" y2="362.0" stroke="#1665a7" />
+<circle cx="496.2" cy="364.3" r="4" fill="#1665a7"/>
+<line x1="491.2" y1="361.5" x2="501.2" y2="371.5" stroke="#1665a7" stroke-width="2"/>
+<line x1="491.2" y1="371.5" x2="501.2" y2="361.5" stroke="#1665a7" stroke-width="2"/>
+<line x1="491.2" y1="357.0" x2="501.2" y2="367.0" stroke="#1665a7" stroke-width="2"/>
+<line x1="491.2" y1="367.0" x2="501.2" y2="357.0" stroke="#1665a7" stroke-width="2"/>
+<polyline points="222.1,119.8 359.1,119.0 414.0,119.5 441.4,120.0 468.8,133.6 496.2,364.3" fill="none" stroke="#1665a7" stroke-width="2"/>
+<text x="85.0" y="580.0" fill="#1665a7">blocking-200: 75/s, answered &lt; 98%</text>
+<line x1="85.0" y1="552.0" x2="111.0" y2="552.0" stroke="#1665a7" stroke-width="3"/>
+<text x="120.0" y="557.0" >blocking-200</text>
+<line x1="222.1" y1="119.2" x2="222.1" y2="119.2" stroke="#c35c00" stroke-width="2"/>
+<line x1="218.1" y1="119.2" x2="226.1" y2="119.2" stroke="#c35c00" />
+<line x1="218.1" y1="119.2" x2="226.1" y2="119.2" stroke="#c35c00" />
+<circle cx="222.1" cy="119.2" r="4" fill="#c35c00"/>
+<line x1="359.1" y1="120.8" x2="359.1" y2="120.8" stroke="#c35c00" stroke-width="2"/>
+<line x1="355.1" y1="120.8" x2="363.1" y2="120.8" stroke="#c35c00" />
+<line x1="355.1" y1="120.8" x2="363.1" y2="120.8" stroke="#c35c00" />
+<circle cx="359.1" cy="120.8" r="4" fill="#c35c00"/>
+<line x1="496.2" y1="118.7" x2="496.2" y2="118.7" stroke="#c35c00" stroke-width="2"/>
+<line x1="492.2" y1="118.7" x2="500.2" y2="118.7" stroke="#c35c00" />
+<line x1="492.2" y1="118.7" x2="500.2" y2="118.7" stroke="#c35c00" />
+<circle cx="496.2" cy="118.7" r="4" fill="#c35c00"/>
+<line x1="633.3" y1="121.1" x2="633.3" y2="121.1" stroke="#c35c00" stroke-width="2"/>
+<line x1="629.3" y1="121.1" x2="637.3" y2="121.1" stroke="#c35c00" />
+<line x1="629.3" y1="121.1" x2="637.3" y2="121.1" stroke="#c35c00" />
+<circle cx="633.3" cy="121.1" r="4" fill="#c35c00"/>
+<line x1="770.4" y1="120.3" x2="770.4" y2="120.3" stroke="#c35c00" stroke-width="2"/>
+<line x1="766.4" y1="120.3" x2="774.4" y2="120.3" stroke="#c35c00" />
+<line x1="766.4" y1="120.3" x2="774.4" y2="120.3" stroke="#c35c00" />
+<circle cx="770.4" cy="120.3" r="4" fill="#c35c00"/>
+<line x1="797.8" y1="121.3" x2="797.8" y2="120.5" stroke="#c35c00" stroke-width="2"/>
+<line x1="793.8" y1="121.3" x2="801.8" y2="121.3" stroke="#c35c00" />
+<line x1="793.8" y1="120.5" x2="801.8" y2="120.5" stroke="#c35c00" />
+<circle cx="797.8" cy="120.9" r="4" fill="#c35c00"/>
+<line x1="825.2" y1="121.6" x2="825.2" y2="120.3" stroke="#c35c00" stroke-width="2"/>
+<line x1="821.2" y1="121.6" x2="829.2" y2="121.6" stroke="#c35c00" />
+<line x1="821.2" y1="120.3" x2="829.2" y2="120.3" stroke="#c35c00" />
+<circle cx="825.2" cy="120.9" r="4" fill="#c35c00"/>
+<line x1="852.6" y1="126.9" x2="852.6" y2="121.9" stroke="#c35c00" stroke-width="2"/>
+<line x1="848.6" y1="126.9" x2="856.6" y2="126.9" stroke="#c35c00" />
+<line x1="848.6" y1="121.9" x2="856.6" y2="121.9" stroke="#c35c00" />
+<circle cx="852.6" cy="124.4" r="4" fill="#c35c00"/>
+<line x1="907.4" y1="353.3" x2="907.4" y2="333.8" stroke="#c35c00" stroke-width="2"/>
+<line x1="903.4" y1="353.3" x2="911.4" y2="353.3" stroke="#c35c00" />
+<line x1="903.4" y1="333.8" x2="911.4" y2="333.8" stroke="#c35c00" />
+<circle cx="907.4" cy="343.6" r="4" fill="#c35c00"/>
+<line x1="902.4" y1="348.3" x2="912.4" y2="358.3" stroke="#c35c00" stroke-width="2"/>
+<line x1="902.4" y1="358.3" x2="912.4" y2="348.3" stroke="#c35c00" stroke-width="2"/>
+<line x1="902.4" y1="328.8" x2="912.4" y2="338.8" stroke="#c35c00" stroke-width="2"/>
+<line x1="902.4" y1="338.8" x2="912.4" y2="328.8" stroke="#c35c00" stroke-width="2"/>
+<polyline points="222.1,119.2 359.1,120.8 496.2,118.7 633.3,121.1 770.4,120.3 797.8,120.9 825.2,120.9 852.6,124.4 907.4,343.6" fill="none" stroke="#c35c00" stroke-width="2"/>
+<text x="375.0" y="580.0" fill="#c35c00">blocking-400: 150/s, answered &lt; 98%</text>
+<line x1="375.0" y1="552.0" x2="401.0" y2="552.0" stroke="#c35c00" stroke-width="3"/>
+<text x="410.0" y="557.0" >blocking-400</text>
+</g></svg>

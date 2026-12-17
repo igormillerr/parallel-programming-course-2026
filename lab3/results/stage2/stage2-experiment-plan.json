@@ -1,0 +1,284 @@
+{
+  "seconds": 20,
+  "warmup": 5,
+  "runs": [
+    {
+      "phase": "calibration",
+      "model": "blocking",
+      "pool": 200,
+      "rate": 25
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 25,
+      "stopAfterFirstFail": true,
+      "pool": 200
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 50,
+      "stopAfterFirstFail": true,
+      "pool": 200
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 75,
+      "stopAfterFirstFail": true,
+      "pool": 200
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 100,
+      "stopAfterFirstFail": true,
+      "pool": 200
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 150,
+      "stopAfterFirstFail": true,
+      "pool": 200
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 25,
+      "stopAfterFirstFail": true,
+      "pool": 400
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 50,
+      "stopAfterFirstFail": true,
+      "pool": 400
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 75,
+      "stopAfterFirstFail": true,
+      "pool": 400
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 100,
+      "stopAfterFirstFail": true,
+      "pool": 400
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 125,
+      "stopAfterFirstFail": true,
+      "pool": 400
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 150,
+      "stopAfterFirstFail": true,
+      "pool": 400
+    },
+    {
+      "phase": "sweep",
+      "model": "blocking",
+      "rate": 200,
+      "stopAfterFirstFail": true,
+      "pool": 400
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 25,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 50,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 100,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 200,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 300,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 400,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 500,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 700,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "sweep",
+      "model": "async",
+      "rate": 1000,
+      "stopAfterFirstFail": true
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 200,
+      "rate": 60,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 200,
+      "rate": 65,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 200,
+      "rate": 70,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 200,
+      "rate": 60,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 200,
+      "rate": 65,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 200,
+      "rate": 70,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 400,
+      "rate": 130,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 400,
+      "rate": 135,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 400,
+      "rate": 140,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 400,
+      "rate": 130,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 400,
+      "rate": 135,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 400,
+      "rate": 140,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "async",
+      "rate": 325,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "async",
+      "rate": 350,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "async",
+      "rate": 375,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "async",
+      "rate": 325,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "async",
+      "rate": 350,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "async",
+      "rate": 375,
+      "repeat": 2
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 200,
+      "rate": 75,
+      "repeat": 1
+    },
+    {
+      "phase": "boundary",
+      "model": "blocking",
+      "pool": 400,
+      "rate": 150,
+      "repeat": 1
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+data/schedule.bin
+out/
+mock/out/
+.gradle/
+build/
+/gradle/

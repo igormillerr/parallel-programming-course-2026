@@ -33,15 +33,33 @@ public final class AirlineClient implements AutoCloseable {
      * in that case, and on interrupt, the request is cancelled at the airline (CANCEL is sent).
      */
     public PriceResult get(PriceKey key, long searchId, Duration timeout) throws InterruptedException {
+        if (Thread.interrupted()) {
+            throw new InterruptedException("interrupted before airline request");
+        }
+
         Call c = start(key, searchId);
+
         try {
             return c.future.get(Math.max(0, timeout.toNanos()), TimeUnit.NANOSECONDS);
-        } catch (TimeoutException e) {
-            return c.cancel() ? PriceResult.TIMEOUT : c.future.getNow(PriceResult.TIMEOUT);
-        } catch (InterruptedException e) {
-            c.cancel();
-            throw e;
-        } catch (ExecutionException e) {
+        }
+        catch (TimeoutException e) {
+            if (c.cancel()) {
+                return PriceResult.TIMEOUT;
+            }
+
+            // readLoop removes the call before completing its future; getNow can still lose the OK.
+            return c.future.join();
+        }
+        catch (InterruptedException e) {
+            if (c.cancel()) {
+                throw e;
+            }
+
+            Thread.currentThread().interrupt();
+
+            return c.future.join();
+        }
+        catch (ExecutionException e) {
             throw new IllegalStateException(e.getCause());
         }
     }
